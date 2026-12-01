@@ -6,9 +6,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=800&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=LLM+Post-training+and+Multimodal+Reasoning;Vision-Language+Models;Beijing+Institute+of+Technology" alt="动态打字：大模型后训练与多模态推理、视觉语言模型、北京理工大学" />
 </p>
 
-## 关于我
+---
 
-你好，我是**潘豪杰**，来自**北京理工大学**，主要做大模型后训练和多模态算法。我关注模型怎样从图像和文档中找到证据，以及怎样验证它给出的答案。
+## 👋 About Me
+
+- 🔭 I'm currently working on **LLM post-training** and **multimodal reasoning**
+- 🤖 Focused on **vision-language models**, **reinforcement learning**, and **evidence retrieval**
+- 📍 Studying at **Beijing Institute of Technology**
+- 🎯 Motto: *To be best*
+
+---
 
 ## 代表项目
 
