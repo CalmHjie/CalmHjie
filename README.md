@@ -11,7 +11,7 @@
 ## 👋 About Me
 
 - 🔭 I'm currently working on **LLM post-training** and **multimodal reasoning**
-- 🤖 Focused on **vision-language models**, **reinforcement learning**, and **evidence retrieval**
+- 🤖 Focused on **vision-language models** and **evidence retrieval**. I use **LoRA/QLoRA** for **supervised fine-tuning (SFT)** and **GRPO** for **reinforcement learning with verifiable rewards**.
 - 📍 Studying at **Beijing Institute of Technology**
 - 🎯 Motto: *To be best*
 
