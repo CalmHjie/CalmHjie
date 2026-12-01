@@ -17,14 +17,6 @@
 
 ---
 
-## 代表项目
-
-**[Chart Evidence RL · 多模态图表问答](https://github.com/qq1102463890-ctrl/chart-evidence-rl)**  
-用图表标注构造监督样本和可验证奖励，通过 LoRA 微调和 GRPO 训练视觉语言模型估读数值、比较大小。
-
-**正桓 · 专利智能审查工作台**  
-用 QLoRA 微调专利审查模型，通过 OCR 解析附图，并用 BM25 从原文中检索证据段落。
-
 ## 常用工具
 
 `Python`　`PyTorch`　`Transformers`　`PEFT`　`TRL`　`vLLM`
