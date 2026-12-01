@@ -29,6 +29,14 @@
 
 `Python`　`PyTorch`　`Transformers`　`PEFT`　`TRL`　`vLLM`
 
+## 🤖 AI Token Usage · [Tokscale](https://tokscale.ai/u/qq1102463890-ctrl)
+
+<p align="center">
+  <a href="https://tokscale.ai/u/qq1102463890-ctrl">
+    <img src="https://tokscale.ai/api/embed/qq1102463890-ctrl/svg?view=3d&amp;tokens=compact&amp;cost=compact&amp;v=1" alt="Tokscale 3D 图，展示我的 Codex Token 用量、活跃天数和估算费用" />
+  </a>
+</p>
+
 ## 🕹️ Arcade Contribution Graph
 
 <p align="center">
