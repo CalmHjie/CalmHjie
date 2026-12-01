@@ -26,7 +26,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: galaga
 
-      - name: Color contribution squares sky blue
+      - name: Adapt the transparent animation to each theme
         shell: python
         run: |
           from pathlib import Path
@@ -44,6 +44,25 @@ jobs:
               palette = dict(zip(levels, blue_levels))
               path = Path(f"dist/galaga-contribution-graph{suffix}.svg")
               tree = ET.parse(path)
+              root = tree.getroot()
+              backdrop = root.find("svg:rect[@width='100%'][@height='100%']", ns)
+              if backdrop is None:
+                  raise ValueError("Expected the Galaga canvas background")
+              root.remove(backdrop)
+
+              dark = suffix == "-dark"
+              for month in root.findall("svg:text", ns):
+                  month.set("fill", "#B1BAC4" if dark else "#57606A")
+              for circle in root.findall("svg:circle", ns):
+                  if circle.get("fill") == "white":
+                      circle.set("fill", "#D6E9F5" if dark else "#55758E")
+                  for attr in ("fill", "stroke"):
+                      if circle.get(attr) in palette:
+                          circle.set(attr, palette[circle.get(attr)])
+              if not dark:
+                  for sprite in root.findall("svg:image", ns):
+                      sprite.set("style", "filter:drop-shadow(0 1px 0.8px #334155)")
+
               for square in tree.findall(".//svg:rect[@rx]", ns):
                   fill = square.get("fill")
                   if fill in palette:
