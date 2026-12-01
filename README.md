@@ -33,9 +33,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" width="100%" alt="Galaga 街机飞船动画，展示我的 GitHub 贡献记录" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph.svg" width="100%" alt="天蓝色 Galaga 街机飞船动画，展示我的 GitHub 贡献记录" />
   </picture>
 </p>
 
