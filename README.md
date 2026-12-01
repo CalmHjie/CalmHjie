@@ -24,7 +24,11 @@
 
 <p align="center">
   <a href="https://tokscale.ai/u/qq1102463890-ctrl">
-    <img src="https://tokscale.ai/api/embed/qq1102463890-ctrl/svg?view=3d&amp;tokens=compact&amp;cost=compact&amp;v=1" alt="Tokscale 3D 图，展示我的 Codex Token 用量、活跃天数和估算费用" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/tokscale-card/tokscale-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/tokscale-card/tokscale-light.svg" />
+      <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/tokscale-card/tokscale-light.svg" alt="Tokscale 3D 图，展示我的 Codex Token 用量、活跃天数和估算费用" />
+    </picture>
   </a>
 </p>
 
@@ -32,9 +36,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" width="100%" alt="黑色星空中的 Galaga 飞船，天蓝色方块代表我的 GitHub 贡献" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/refs/heads/output/galaga-contribution-graph.svg" width="100%" alt="Galaga 飞船穿过星空，天蓝色方块代表我的 GitHub 贡献" />
   </picture>
 </p>
 
