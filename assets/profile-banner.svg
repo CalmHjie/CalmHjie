@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246" role="img" aria-labelledby="title desc">
   <title id="title">Jie_ · Beijing Institute of Technology</title>
-  <desc id="desc">LLM post-training and multimodal reasoning. An illustrative chart branches into three sampled responses, each paired with its own reward.</desc>
+  <desc id="desc">LLM post-training and multimodal reasoning. A fully connected feedforward network links three inputs to four hidden units and two outputs.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
       <stop stop-color="#C6EAFB"/>
@@ -21,15 +21,6 @@
     <style>
       .ui { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .diagram-label { font-family: 'IBM Plex Mono', Consolas, 'Liberation Mono', monospace; font-size: 14px; font-weight: 600; letter-spacing: .75px; fill: #1C4C68; }
-      .signal { opacity: 0; }
-      @media (prefers-reduced-motion: no-preference) {
-        .signal { animation: trace 5.5s ease-in-out infinite; }
-        @keyframes trace {
-          0%, 16% { stroke-dashoffset: 8; opacity: 0; }
-          24%, 48% { opacity: .85; }
-          65%, 100% { stroke-dashoffset: -99; opacity: 0; }
-        }
-      }
     </style>
   </defs>
   <g clip-path="url(#edges)">
@@ -44,41 +35,29 @@
       <text x="43" y="204" font-size="23" font-weight="550" fill="#123751">LLM Post-training <tspan fill="#256589">·</tspan> Multimodal Reasoning</text>
     </g>
     <g transform="translate(557 57) scale(1.025)">
-      <g class="diagram-label">
-        <text x="0" y="11">CHART</text><text x="155" y="11">SAMPLES</text><text x="296" y="11">REWARDS</text>
+      <g class="diagram-label" text-anchor="middle">
+        <text x="48" y="12">INPUT</text>
+        <text x="201" y="12">HIDDEN</text>
+        <text x="354" y="12">OUTPUT</text>
       </g>
-      <g fill="none" stroke="#397494" stroke-width="1.65" stroke-linecap="round">
-        <path d="M83 77H96Q110 77 120 52T145 35H154"/>
-        <path d="M83 77H154"/>
-        <path d="M83 77H96Q110 77 120 102T145 119H154"/>
-        <path d="M239 35H295M239 77H295M239 119H295" stroke-dasharray="2 4"/>
-        <path class="signal" d="M83 77H154" pathLength="100" stroke="#FAFEFF" stroke-width="3" stroke-dasharray="7 104"/>
+      <g fill="none" stroke="#336F93" stroke-width="1.45" stroke-opacity=".67">
+        <path d="M48 52L201 38 M48 52L201 66 M48 52L201 94 M48 52L201 122 M48 80L201 38 M48 80L201 66 M48 80L201 94 M48 80L201 122 M48 108L201 38 M48 108L201 66 M48 108L201 94 M48 108L201 122"/>
+        <path d="M201 38L354 61 M201 38L354 99 M201 66L354 61 M201 66L354 99 M201 94L354 61 M201 94L354 99 M201 122L354 61 M201 122L354 99"/>
       </g>
-      <rect x="0" y="38" width="83" height="78" rx="10" fill="#DFF4FF" stroke="#4D99B8" stroke-width="1.35"/>
-      <g fill="url(#ink)">
-        <rect x="14" y="77" width="10" height="24" rx="1.5"/>
-        <rect x="29" y="59" width="10" height="42" rx="1.5"/>
-        <rect x="44" y="70" width="10" height="31" rx="1.5"/>
-        <rect x="59" y="50" width="10" height="51" rx="1.5"/>
+      <g fill="#EAF8FF" stroke="#276789" stroke-width="1.8">
+        <circle cx="48" cy="52" r="8.5"/>
+        <circle cx="48" cy="80" r="8.5"/>
+        <circle cx="48" cy="108" r="8.5"/>
       </g>
-      <path d="M11 101.5H72" stroke="#447A95" stroke-width="1.3"/>
-      <g transform="translate(0 35)">
-        <rect x="155" y="-13" width="84" height="26" rx="6" fill="#E5F5FD" stroke="#5393AE" stroke-width="1.2"/>
-        <path d="M166 -3h37M166 3h24" fill="none" stroke="#38667D" stroke-width="2" stroke-linecap="round"/>
-        <rect x="296" y="-4" width="99" height="8" rx="4" fill="#D7F0FC" stroke="#68A2BE" stroke-width=".9"/>
-        <rect x="296" y="-4" width="57" height="8" rx="4" fill="url(#ink)"/>
+      <g fill="#B1E3FA" stroke="#1C607E" stroke-width="1.8">
+        <circle cx="201" cy="38" r="8.5"/>
+        <circle cx="201" cy="66" r="8.5"/>
+        <circle cx="201" cy="94" r="8.5"/>
+        <circle cx="201" cy="122" r="8.5"/>
       </g>
-      <g transform="translate(0 77)">
-        <rect x="155" y="-13" width="84" height="26" rx="6" fill="#E5F5FD" stroke="#5393AE" stroke-width="1.2"/>
-        <path d="M166 -3h51M166 3h31" fill="none" stroke="#38667D" stroke-width="2" stroke-linecap="round"/>
-        <rect x="296" y="-4" width="99" height="8" rx="4" fill="#D7F0FC" stroke="#68A2BE" stroke-width=".9"/>
-        <rect x="296" y="-4" width="94" height="8" rx="4" fill="url(#ink)"/>
-      </g>
-      <g transform="translate(0 119)">
-        <rect x="155" y="-13" width="84" height="26" rx="6" fill="#E5F5FD" stroke="#5393AE" stroke-width="1.2"/>
-        <path d="M166 -3h30M166 3h42" fill="none" stroke="#38667D" stroke-width="2" stroke-linecap="round"/>
-        <rect x="296" y="-4" width="99" height="8" rx="4" fill="#D7F0FC" stroke="#68A2BE" stroke-width=".9"/>
-        <rect x="296" y="-4" width="38" height="8" rx="4" fill="url(#ink)"/>
+      <g fill="url(#ink)" stroke="#194D6F" stroke-width="1.8">
+        <circle cx="354" cy="61" r="8.5"/>
+        <circle cx="354" cy="99" r="8.5"/>
       </g>
     </g>
   </g>
