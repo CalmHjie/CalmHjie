@@ -1,0 +1,72 @@
+name: Transparent Tokscale card
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tokscale-card.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tokscale-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch the light and dark Tokscale 3D cards
+        env:
+          PROFILE: ${{ github.repository_owner }}
+        run: |
+          for theme in light dark; do
+            curl --fail --silent --show-error --location --retry 3 --max-time 45 \
+              "https://tokscale.ai/api/embed/${PROFILE}/svg?view=3d&tokens=compact&cost=compact&theme=${theme}" \
+              --output "${theme}.svg"
+          done
+
+      - name: Remove the card background and frame
+        shell: python
+        run: |
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          namespace = "http://www.w3.org/2000/svg"
+          ET.register_namespace("", namespace)
+          ns = {"s": namespace}
+          output = Path("dist")
+          output.mkdir()
+          for theme in ("light", "dark"):
+              tree = ET.parse(f"{theme}.svg")
+              root = tree.getroot()
+              if root.get("data-template") != "3d" or root.find("s:g[@data-contribution-grid='3d']", ns) is None:
+                  raise ValueError(f"Expected a Tokscale 3D card for {theme}")
+
+              width, height = float(root.attrib["width"]), float(root.attrib["height"])
+              backgrounds = []
+              for rect in root.findall("s:rect", ns):
+                  x, y = float(rect.get("x", "0")), float(rect.get("y", "0"))
+                  w, h = float(rect.attrib["width"]), float(rect.attrib["height"])
+                  if (x, y, w, h) == (0, 0, width, height):
+                      backgrounds.append(rect)
+                  elif (x, y, w, h) == (0.5, 0.5, width - 1, height - 1) and rect.get("fill") == "none":
+                      root.remove(rect)
+              if len(backgrounds) != 1:
+                  raise ValueError(f"Expected one full-size background for {theme}")
+              root.remove(backgrounds[0])
+              tree.write(output / f"tokscale-{theme}.svg", encoding="utf-8", xml_declaration=True)
+
+      - name: Publish the transparent cards
+        uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd
+        with:
+          target_branch: tokscale-card
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
