@@ -47,4 +47,12 @@
   </picture>
 </p>
 
-**联系我**　[1102463890@qq.com](mailto:1102463890@qq.com)
+---
+
+## 📫 Connect
+
+- 📧 Email · [`1102463890@qq.com`](mailto:1102463890@qq.com)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:87CEEB,55:2584B3,100:102536&amp;height=120&amp;section=footer" width="100%" alt="" />
+</p>
