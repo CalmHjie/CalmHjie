@@ -17,10 +17,6 @@
 
 ---
 
-## 常用工具
-
-`Python`　`PyTorch`　`Transformers`　`PEFT`　`TRL`　`vLLM`
-
 ## 🤖 AI Token Usage · [Tokscale](https://tokscale.ai/u/qq1102463890-ctrl)
 
 <p align="center">
