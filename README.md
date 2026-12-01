@@ -2,6 +2,10 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Haojie Pan · 大模型后训练与视觉语言模型" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=800&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=LLM+Post-training+and+Multimodal+Reasoning;Vision-Language+Models;Beijing+Institute+of+Technology" alt="动态打字：大模型后训练与多模态推理、视觉语言模型、北京理工大学" />
+</p>
+
 ## 关于我
 
 你好，我是**潘豪杰**，来自**北京理工大学**，主要做大模型后训练和多模态算法。我关注模型怎样从图像和文档中找到证据，以及怎样验证它给出的答案。
@@ -17,5 +21,15 @@
 ## 常用工具
 
 `Python`　`PyTorch`　`Transformers`　`PEFT`　`TRL`　`vLLM`
+
+## 🕹️ Arcade Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/qq1102463890-ctrl/qq1102463890-ctrl/output/galaga-contribution-graph.svg" width="100%" alt="Galaga 街机飞船动画，展示我的 GitHub 贡献记录" />
+  </picture>
+</p>
 
 **联系我**　[1102463890@qq.com](mailto:1102463890@qq.com)
