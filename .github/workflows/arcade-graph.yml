@@ -26,6 +26,50 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: galaga
 
+      - name: Apply the sky-blue arcade palette
+        shell: python
+        run: |
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          namespace = "http://www.w3.org/2000/svg"
+          ET.register_namespace("", namespace)
+          def tag(name):
+              return f"{{{namespace}}}{name}"
+
+          # Light and dark theme colors from the pinned Galaga generator.
+          palettes = {
+              "": {
+                  "#000000": "#B6E4FB", "#aaaaaa": "#204963",
+                  "#9be9a8": "#358BB8", "#40c463": "#1974A7",
+                  "#30a14e": "#0D598B", "#216e39": "#083A63",
+              },
+              "-dark": {
+                  "#000000": "#82C5E8", "#aaaaaa": "#133E5A",
+                  "#0e4429": "#246D98", "#006d32": "#175B85",
+                  "#26a641": "#0E4973", "#39d353": "#082E50",
+              },
+          }
+          for suffix, palette in palettes.items():
+              file = Path(f"dist/galaga-contribution-graph{suffix}.svg")
+              svg = file.read_text(encoding="utf-8")
+              for original, blue in palette.items():
+                  svg = svg.replace(original, blue)
+              root = ET.fromstring(svg)
+              # The ship and shots are embedded pixel art. Tint their pixels and preserve alpha.
+              defs = ET.Element(tag("defs"))
+              root.insert(0, defs)
+              tint = ET.SubElement(defs, tag("filter"), {
+                  "id": "sky-sprites", "color-interpolation-filters": "sRGB",
+              })
+              ET.SubElement(tint, tag("feColorMatrix"), {
+                  "type": "matrix",
+                  "values": "0.02 0.05 0.01 0 0.01   0.08 0.28 0.04 0 0.14   0.11 0.39 0.05 0 0.27   0 0 0 1 0",
+              })
+              for sprite in root.iter(tag("image")):
+                  sprite.set("filter", "url(#sky-sprites)")
+              ET.ElementTree(root).write(file, encoding="utf-8")
+
       - name: Publish SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@c0d7ff0487ee0415efb7f32dab10ea880330b1dd
         with:
