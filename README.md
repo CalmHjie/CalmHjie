@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=800&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=LLM+Post-training+and+Multimodal+Reasoning;Vision-Language+Models;Beijing+Institute+of+Technology" alt="动态打字：大模型后训练与多模态推理、视觉语言模型、北京理工大学" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3200&amp;pause=800&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=LLM+Post-training+and+Multimodal+Reasoning;Beijing+Institute+of+Technology" alt="动态打字：大模型后训练与多模态推理、北京理工大学" />
 </p>
 
 ---
