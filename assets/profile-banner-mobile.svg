@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="296" viewBox="0 0 440 296" role="img" aria-labelledby="title desc">
-  <title id="title">Jie_ · Beijing Institute of Technology</title>
+  <title id="title">Jie · Beijing Institute of Technology</title>
   <desc id="desc">LLM post-training and multimodal reasoning. A fully connected feedforward network links three inputs to four hidden units and two outputs.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
@@ -31,7 +31,7 @@
     </g>
     <g class="ui">
       <text x="43" y="35" font-size="15" font-weight="600" fill="#174460" letter-spacing=".25">Beijing Institute of Technology</text>
-      <text x="20" y="108" font-size="80" font-weight="750" letter-spacing="-4" fill="#102536">Jie<tspan fill="#145D88">_</tspan></text>
+      <text x="20" y="108" font-size="80" font-weight="750" letter-spacing="-4" fill="#102536">Jie</text>
       <text x="23" y="141" font-size="18" font-weight="550" fill="#123751">LLM Post-training <tspan fill="#256589">·</tspan> Multimodal Reasoning</text>
     </g>
     <g transform="translate(25 163) scale(.95)">

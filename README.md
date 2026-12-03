@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/CalmHjie/CalmHjie/main/assets/profile-banner-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/CalmHjie/CalmHjie/main/assets/profile-banner.svg" width="100%" alt="Jie_ · 北京理工大学 · 大模型后训练与多模态推理。前馈神经网络示意图，依次为输入层、隐藏层和输出层。" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/CalmHjie/CalmHjie/main/assets/profile-banner-mobile.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/CalmHjie/CalmHjie/main/assets/profile-banner.svg?v=2" width="100%" alt="Jie · 北京理工大学 · 大模型后训练与多模态推理。前馈神经网络示意图，依次为输入层、隐藏层和输出层。" />
   </picture>
 </p>
 
